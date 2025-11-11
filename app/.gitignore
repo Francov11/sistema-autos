@@ -1,0 +1,15 @@
+# 🧠 Entorno virtual
+venv/
+.env/
+
+
+instance/
+*.db
+*.sqlite3
+
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+

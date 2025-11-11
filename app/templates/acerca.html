@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}Acerca del Proyecto{% endblock %}
+{% block content %}
+<div class="card shadow p-4" style="max-width: 900px; margin: 0 auto;">
+    <h3 class="text-dark mb-3 text-center">Acerca del Proyecto</h3>
+
+    <p>
+        Este sistema web fue desarrollado como parte de la evaluación final de la asignatura 
+        <strong>Programación II</strong> del <em>Centro Politécnico Malvinas Argentinas</em>. 
+        Su propósito es poner en práctica los conocimientos adquiridos durante la cursada, 
+        integrando los conceptos de <strong>Programación Orientada a Objetos</strong>, 
+        <strong>Flask</strong> y <strong>Bases de Datos Relacionales</strong> en un proyecto funcional y completo.
+    </p>
+
+    <p>
+        La aplicación consiste en un <strong>gestor de registros de vehículos</strong>, 
+        donde los usuarios pueden cargar, visualizar, editar y eliminar información sobre distintos autos, 
+        incluyendo datos como marca, modelo, año, precio y tipo de combustible. 
+        Todo el sistema fue construido bajo una arquitectura MVC simplificada, 
+        utilizando <em>Python</em> como lenguaje base y <em>Flask</em> como microframework para el desarrollo web.
+    </p>
+
+    <p>
+        El almacenamiento de la información se realiza mediante <strong>SQLite</strong> y el ORM 
+        <strong>SQLAlchemy</strong>, lo que permite interactuar con la base de datos a través de clases y objetos 
+        en lugar de sentencias SQL directas. 
+        Esta implementación demuestra el manejo de operaciones CRUD (crear, leer, actualizar y eliminar) 
+        de manera segura y eficiente.
+    </p>
+
+    <p>
+        En cuanto al diseño visual, se utilizó <strong>Bootstrap 5</strong> para lograr una interfaz moderna, 
+        limpia y completamente <em>responsive</em>, adaptándose automáticamente a distintos dispositivos 
+        (computadoras, tablets y celulares). 
+        Se priorizó la coherencia visual, el contraste adecuado y la accesibilidad para una mejor experiencia de usuario.
+    </p>
+
+    <p>
+        Desde el punto de vista funcional, el sistema incluye un mecanismo de <strong>inicio de sesión</strong> 
+        con contraseñas cifradas mediante <code>werkzeug.security</code>, garantizando la seguridad de acceso. 
+        Cada vista está protegida por sesiones de usuario, evitando el acceso no autorizado a las funciones 
+        principales del sistema.
+    </p>
+
+    <p>
+        Este proyecto refleja el proceso completo de desarrollo de una aplicación web: 
+        desde la planificación del modelo de datos, el diseño de la interfaz, la lógica del servidor 
+        y la integración de componentes visuales, hasta la generación de una base de datos persistente 
+        y funcional. 
+        Representa un ejercicio de aplicación práctica de los contenidos teóricos de la materia, 
+        así como una instancia de aprendizaje significativo en desarrollo de software con <strong>Python</strong>.
+    </p>
+
+    <hr>
+
+    <p class="text-center text-muted fst-italic mt-3">
+        “El conocimiento se consolida cuando se transforma en práctica.”<br>
+        — Proyecto Final · Programación II · 2025
+    </p>
+</div>
+{% endblock %}

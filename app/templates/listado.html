@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}Listado de Autos{% endblock %}
+{% block content %}
+
+<style>
+    .listado-wrapper {
+        min-height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .listado-card {
+        width: 100%;
+        max-width: 900px;
+    }
+</style>
+
+<div class="listado-wrapper">
+    <div class="card shadow p-4 listado-card">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h3 class="text-dark mb-0">Listado de Autos</h3>
+            <a href="{{ url_for('formulario') }}" class="btn btn-primary">+ Agregar nuevo</a>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead class="table-primary text-center">
+                    <tr>
+                        <th>ID</th>
+                        <th>Marca</th>
+                        <th>Modelo</th>
+                        <th>Año</th>
+                        <th>Precio</th>
+                        <th>Combustible</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                {% for dato in datos %}
+                    <tr class="text-center">
+                        <td>{{ dato.id }}</td>
+                        <td>{{ dato.marca }}</td>
+                        <td>{{ dato.modelo }}</td>
+                        <td>{{ dato.anio }}</td>
+                        <td>${{ "%.2f"|format(dato.precio) }}</td>
+                        <td>{{ dato.combustible }}</td>
+                        <td>
+                            <a href="{{ url_for('editar', id=dato.id) }}" class="btn btn-warning btn-sm">Editar</a>
+                            <a href="{{ url_for('eliminar', id=dato.id) }}" class="btn btn-danger btn-sm">Eliminar</a>
+                        </td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
